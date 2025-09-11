@@ -1,3 +1,5 @@
 [user]
 	name = maurits
 	email = maurits@klaa.re
+[core]
+	autocrlf = true
